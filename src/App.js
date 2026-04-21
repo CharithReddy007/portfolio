@@ -1,5 +1,4 @@
 import React from 'react';
-import { useTheme } from './hooks/useTheme';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -13,11 +12,9 @@ import Contact from './components/Contact';
 import Footer from './components/Footer';
 
 export default function App() {
-  const { theme, toggle } = useTheme();
-
   return (
     <>
-      <Navbar theme={theme} onToggleTheme={toggle} />
+      <Navbar />
       <main>
         <Hero />
         <About />
