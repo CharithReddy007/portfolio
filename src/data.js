@@ -1,0 +1,135 @@
+export const projects = [
+  {
+    id: '01',
+    title: 'Dedicated Mentoring System',
+    subtitle: 'HePro AI Internship',
+    year: '2026',
+    desc: 'Hybrid AI framework combining rule-based scoring and K-Means clustering to identify at-risk, high-performing, and career-uncertain students at scale. Processes academic, wellness, productivity, and career-related data to generate performance scores, segment students into hidden clusters, and match mentors by expertise and availability.',
+    tags: ['Python', 'scikit-learn', 'K-Means', 'pandas', 'Data Viz'],
+    github: 'https://github.com/CharithReddy007/Students',
+    color: '#eff4ff',
+    accent: '#2563eb',
+  },
+  {
+    id: '02',
+    title: 'The Alchemist Abstractor',
+    subtitle: 'NLP Summarization Engine',
+    year: '2025–26',
+    desc: 'Generates human-like abstractive summaries from long unstructured PDFs and Word files. Unlike extractive systems that copy sentences, this system performs true abstraction — capturing key ideas with coherence, accuracy, and optional citations using transformer-based NLP.',
+    tags: ['NLP', 'Transformers', 'Python', 'PDF', 'Abstractive AI'],
+    github: 'https://github.com/CharithReddy007/NLP_Project',
+    color: '#f0fdf4',
+    accent: '#16a34a',
+  },
+  {
+    id: '03',
+    title: 'LeetCode Helper Chatbot',
+    subtitle: 'AI Coding Assistant',
+    year: '2025–26',
+    desc: 'AI-powered chatbot that provides problem explanations, hints, and optimised solutions to improve coding efficiency. Uses natural language processing to let users ask coding doubts conversationally and receive step-by-step real-time guidance.',
+    tags: ['LLM', 'NLP', 'Python', 'Chatbot'],
+    github: 'https://github.com/CharithReddy007',
+    color: '#fefce8',
+    accent: '#ca8a04',
+  },
+  {
+    id: '04',
+    title: 'Restaurant Reservation System',
+    subtitle: 'Full Stack Web Application',
+    year: '2025',
+    desc: 'Full-stack web application enabling users to discover restaurants, check real-time seat availability, and complete bookings end-to-end. Clean interface with a complete booking flow and backend persistence.',
+    tags: ['Full Stack', 'JavaScript', 'Database', 'Web App'],
+    github: 'https://github.com/CrustyLox/Restaurant_Reservation_System',
+    color: '#fff7ed',
+    accent: '#ea580c',
+  },
+  {
+    id: '05',
+    title: 'Carnival Finance Tracker',
+    subtitle: 'College Fest Management',
+    year: '2025',
+    desc: 'Finance tracking system built for a college fest that records and monitors user payments, ensuring accurate transaction tracking and organised financial records. Includes an admin module for centralised control and improved data reliability.',
+    tags: ['Python', 'DBMS', 'Admin Panel'],
+    github: 'https://github.com/Aniche007/carnival-finance-tracker',
+    color: '#fdf4ff',
+    accent: '#9333ea',
+  },
+  {
+    id: '06',
+    title: 'Grocery Billing & Inventory System',
+    subtitle: 'Java Desktop Application',
+    year: '2024',
+    desc: 'Desktop application with a full GUI for grocery billing and inventory tracking, built using Java Swing and AWT. Handles product management, billing logic, and real-time inventory updates in a clean, responsive window.',
+    tags: ['Java', 'Swing', 'AWT', 'GUI', 'Desktop'],
+    github: 'https://github.com/CharithReddy007/Enhanced-Grocery-Billing-Inventory-Tracking-System',
+    color: '#f0fdfa',
+    accent: '#0d9488',
+  },
+];
+
+export const skills = [
+  {
+    category: 'Languages',
+    items: [
+      { name: 'Python', level: 90 },
+      { name: 'Java', level: 75 },
+      { name: 'JavaScript', level: 70 },
+      { name: 'C', level: 85 },
+    ],
+  },
+  {
+    category: 'AI & Machine Learning',
+    items: [
+      { name: 'Machine Learning', level: 85 },
+      { name: 'NLP / Transformers', level: 85 },
+      { name: 'scikit-learn', level: 70 },
+      { name: 'Deep Learning', level: 75 },
+    ],
+  },
+  {
+    category: 'Core CS',
+    items: [
+      { name: 'Data Structures & Algo', level: 90 },
+      { name: 'OOP', level: 80 },
+      { name: 'DBMS', level: 95 },
+      { name: 'Web Development', level: 75 },
+    ],
+  },
+];
+
+export const experience = [
+  {
+    period: 'Jan 2026 – Feb 2026',
+    role: 'AI / ML Intern',
+    org: 'Hepro AI',
+    type: 'work',
+    points: [
+      'Designed an intelligent student mentoring analytics system using rule-based scoring and K-Means clustering.',
+      'Built an end-to-end data pipeline: synthetic dataset design, feature engineering, normalisation, and visualisation.',
+      'Delivered actionable mentoring recommendations using Python, pandas, and scikit-learn.',
+    ],
+  },
+  {
+    period: 'Dec 2025 – Jan 2026',
+    role: 'Quantum Fundamentals & Advanced Algorithms',
+    org: 'Qubitech — Wiser Program',
+    type: 'training',
+    points: [
+      'Explored the convergence of HPC, AI, and Quantum Computing.',
+      'Studied hybrid quantum–classical workflows including VQE.',
+      'Analysed real-world use cases: AI-driven power grid optimisation and battery material discovery.',
+    ],
+  },
+  {
+    period: 'Aug 2023 – Present',
+    role: 'B.Tech — Artificial Intelligence',
+    org: 'Mahindra University, Hyderabad',
+    type: 'education',
+    badge: 'CGPA 9.28 / 10',
+    points: [
+      'Coursework in Computer Science, AI, and Machine Learning fundamentals.',
+      'Merit-based scholarships in 2024 and 2025, worth ₹1,00,000 total.',
+      'Technical Representative on the Student Council; active member of Enigma CS Club.',
+    ],
+  },
+];

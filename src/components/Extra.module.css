@@ -1,0 +1,188 @@
+.section {
+  padding: 8rem 3rem;
+  background: var(--off-white);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner { 
+  max-width: 1100px; 
+  margin: 0 auto; 
+}
+
+.header {
+  margin-bottom: 4rem;
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+.header.headerVisible { opacity: 1; transform: translateY(0); }
+
+.eyebrow {
+  font-size: 11.5px; font-weight: 500; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--ink-4); margin-bottom: 0.7rem;
+}
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  letter-spacing: -0.03em; color: var(--ink); margin-bottom: 0.6rem;
+}
+.headingSub { font-size: 15px; color: var(--ink-3); }
+
+.blockLabel {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.09em;
+  text-transform: uppercase; color: var(--ink-4); margin-bottom: 1.4rem;
+}
+
+/* ✅ Top grid improved */
+.topGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr; /* better balance */
+  gap: 2rem; /* more breathing space */
+  margin-bottom: 2rem;
+  align-items: stretch; /* important */
+}
+
+/* Achievements */
+.achieveBlock {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 16px; padding: 1.8rem;
+  min-height: 380px; /* match right side */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+.achieveBlock.achieveVisible { opacity: 1; transform: translateY(0); }
+
+.achieveList { display: flex; flex-direction: column; }
+
+.achieveRow {
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 0.9rem 0; /* slightly more space */
+  border-bottom: 1px solid var(--border);
+  opacity: 0; transform: translateX(-12px);
+  transition: opacity 0.5s var(--ease-out), transform 0.5s var(--ease-out);
+}
+.achieveBlock.achieveVisible .achieveRow { opacity: 1; transform: translateX(0); }
+.achieveRow:last-child { border-bottom: none; }
+
+.achieveText { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.achieveTitle { font-size: 13.5px; font-weight: 500; color: var(--ink); letter-spacing: -0.01em; }
+.achieveOrg { font-size: 11.5px; color: var(--ink-4); }
+
+.achieveVal {
+  font-size: 12px; color: var(--accent); font-weight: 500;
+  white-space: nowrap;
+}
+
+/* ✅ Fun facts upgraded */
+.factsBlock {
+  background: var(--ink); border-radius: 16px; padding: 2rem;
+  display: flex; flex-direction: column;
+  justify-content: space-between;
+  min-height: 380px;
+
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.8s 0.15s var(--ease-out), transform 0.8s 0.15s var(--ease-out);
+}
+.factsBlock.factsVisible { opacity: 1; transform: translateY(0); }
+
+.factsBlock .blockLabel { 
+  color: rgba(255,255,255,0.3); 
+  margin-bottom: 0; 
+}
+
+/* ✅ Centered + fuller look */
+.factDisplay {
+  flex: 1;
+  display: flex; 
+  align-items: center;
+  justify-content: center; /* centered now */
+  text-align: center;
+  min-height: 180px;
+  padding: 0 10px;
+}
+
+/* smoother animation */
+.factText {
+  font-family: var(--font-display); 
+  font-style: italic;
+  font-size: 1.1rem; 
+  color: rgba(255,255,255,0.85);
+  line-height: 1.6; 
+  letter-spacing: -0.02em;
+
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* dots centered */
+.factDots { 
+  display: flex; 
+  justify-content: center;
+  gap: 8px; 
+  margin-top: 10px;
+}
+
+.dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: rgba(255,255,255,0.2); border: none; cursor: pointer;
+  transition: background 0.2s, transform 0.2s; padding: 0;
+}
+.dotActive { background: rgba(255,255,255,0.85); transform: scale(1.3); }
+
+/* Timeline */
+.timelineBlock {
+  background: var(--white); border: 1px solid var(--border);
+  border-radius: 16px; padding: 2rem 2.5rem;
+  margin-top: 1rem;
+
+  opacity: 0; transform: translateY(20px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+.timelineBlock.tlVisible { opacity: 1; transform: translateY(0); }
+
+.tl {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  position: relative;
+}
+
+.tl::before {
+  content: '';
+  position: absolute;
+  top: 11px; left: 24px; right: 24px; height: 1px;
+  background: var(--border-strong);
+}
+
+.tlRow {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 0.8rem; position: relative; padding: 0 0.5rem;
+  opacity: 0; transform: translateY(14px);
+  transition: opacity 0.5s var(--ease-out), transform 0.5s var(--ease-out);
+}
+.timelineBlock.tlVisible .tlRow { opacity: 1; transform: translateY(0); }
+
+.tlYear {
+  font-family: var(--font-display); font-style: italic;
+  font-size: 1rem; color: var(--ink); letter-spacing: -0.03em;
+}
+.tlDot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--ink); position: relative; z-index: 1;
+}
+.tlEvent {
+  font-size: 11.5px; color: var(--ink-3); line-height: 1.6;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .section { padding: 5rem 1.5rem; }
+  .topGrid { grid-template-columns: 1fr; }
+  .tl { grid-template-columns: 1fr; }
+  .tl::before { display: none; }
+  .tlRow { flex-direction: row; align-items: flex-start; text-align: left; gap: 1rem; }
+  .tlEvent { text-align: left; }
+}

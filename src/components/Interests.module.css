@@ -1,0 +1,143 @@
+.section {
+  padding: 8rem 3rem;
+  background: var(--white);
+  border-top: 1px solid var(--border);
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 4rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+.header.headerVisible { opacity: 1; transform: translateY(0); }
+
+.eyebrow {
+  font-size: 11.5px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-4);
+  margin-bottom: 0.7rem;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 0.6rem;
+}
+
+.headingSub {
+  font-size: 15px;
+  color: var(--ink-3);
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 4rem;
+}
+
+.card {
+  background: var(--white);
+  padding: 2rem 1.8rem;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out), background 0.2s;
+}
+
+.card.visible { opacity: 1; transform: translateY(0); }
+.card:hover { background: var(--off-white); }
+
+.emoji {
+  font-size: 1.6rem;
+  display: block;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.cardTitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  margin-bottom: 0.6rem;
+}
+
+.cardDesc {
+  font-size: 13.5px;
+  color: var(--ink-3);
+  line-height: 1.75;
+}
+
+/* Now strip */
+.now {
+  background: var(--ink);
+  border-radius: 16px;
+  padding: 2.2rem 2.5rem;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+.now.nowVisible { opacity: 1; transform: translateY(0); }
+
+.nowTitle {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+  margin-bottom: 1.5rem;
+}
+
+.nowGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.nowItem {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nowLabel {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+}
+
+.nowValue {
+  font-size: 13px;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .section { padding: 5rem 1.5rem; }
+  .grid { grid-template-columns: 1fr 1fr; }
+  .nowGrid { grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  .nowGrid { grid-template-columns: 1fr; }
+}
